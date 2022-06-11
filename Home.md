@@ -1,8 +1,10 @@
 # Measuring the lifetime of the muon
 
-High energy particle physics is one of the coolest and most mysterious branches of physics around. This experiment provides a taster on what it's like to work with particles studied in this field, using the highest energy sources for exotic particles around - cosmic rays. This experiment mashes up concepts from relativity, particle physics, and electrodynamics, it's a great way to build up your skills in building up a detailed picture from relatively simple components and information. 
+High energy particle physics is one of the coolest and most mysterious branches of physics around. This experiment provides a taster on what it's like to work with particles studied in this field, using the highest energy sources for exotic particles around - cosmic rays. This experiment mashes up concepts from relativity, particle physics, and electrodynamics, touching on physics problems both solved and yet to be understood. it's a great way to build up your skills in creating a detailed picture from simple components and information.
 
 ## What are muons?
+
+Before you get into this experiment, you're going to want to familiarise yourself with the particles of interest - muons. For beginning your journey, it helps to think of these exotic particles as electrons with extra mass tacked on. This is reflected in its decay chain, muons decay into electrons or positrons and neutrinos. It is this property that will enable their measurement, keep that in mind when developing a method for this experiment. Lots of muon experiments exist which describe both their properties in the context of collider physics, and cosmic origins, including how cosmic rays decay to produce muons and the energy expected from their production. The book _Introduction to Elementary Particles_ by David Jeffrey Griffiths and the paper _Determining the muon mass using a scintillator-based detector_ by Neal Woo and John Essick are some good starting points.
 
 ## How do we catch them?
 
@@ -17,4 +19,4 @@ High energy particle physics is one of the coolest and most mysterious branches 
 ### Matching up a model to reality with Monte Carlo
 
 ## Extra credit
-This experiment as it exists is interesting, however their exists plenty of room to do something different and exciting. Dive in deeper with some of these extra tasks.
+This experiment as it exists is interesting, however there is plenty of room to do something different and exciting. Dive in deeper with some of these extra tasks.
