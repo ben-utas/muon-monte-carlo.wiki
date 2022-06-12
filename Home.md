@@ -8,7 +8,11 @@ Before you get into this experiment, you're going to want to familiarise yoursel
 
 ## How do we catch them?
 
+Hopefully now you know a bit about the properties of what we are hunting, and you're starting to think about how we can use these properties to our advantage. These next couple of sections will introduce the tools that are provided as a part of this experiment. It's pretty clear how they come together, but think about what it implies about the physics going on and the information you are collecting!
+
 ### Scintillators
+
+### Photomultipliers
 
 ### Pulse recording
 
