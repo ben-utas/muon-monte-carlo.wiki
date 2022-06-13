@@ -12,6 +12,8 @@ Hopefully now you know a bit about the properties of what we are hunting, and yo
 
 ### Scintillators
 
+At the experiment station if things haven't changed much you should see a big black box. Now, if everything is turned off, I think you should have a peek. Oh look, it's a big hunk of plastic wrapped in foil! Isn't that neat! On closer inspection, you may notice this seemingly ordinary plastic cylinder has an eerie blue glow to it. That's because it's made out of scintillating material. What does that mean? It's structured in such a way that it gets excited by ionizing radiation, and shows fluorescence 
+
 ### Photomultipliers
 
 ### Pulse recording
