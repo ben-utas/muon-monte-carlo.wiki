@@ -16,6 +16,8 @@ At the experiment station if things haven't changed much you should see a big bl
 
 ### Photomultipliers
 
+We need a way to convert information 
+
 ### Pulse recording
 
 ## How do we know what we are looking at?
